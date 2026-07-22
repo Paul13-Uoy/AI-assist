@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chính sách thưởng — R&D Telani (Etsy)</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#1c2530; --muted:#5b6672;
+    --line:#e3e7ec; --accent:#2f6f5b; --accent-soft:#e7f1ec;
+    --warn:#b25a12; --warn-soft:#fbf0e4; --gold:#9a7a1e; --gold-soft:#f7f0da;
+    --opt:#5a5aa8; --opt-soft:#ececf7; --head:#eef1f4;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    line-height:1.6; font-size:15px;
+  }
+  .wrap{max-width:920px; margin:0 auto; padding:40px 24px 80px}
+  header.doc{
+    background:linear-gradient(135deg,#2f6f5b,#3f8f74); color:#fff;
+    border-radius:16px; padding:34px 34px 28px; margin-bottom:10px;
+  }
+  header.doc .kick{font-size:12px; letter-spacing:.14em; text-transform:uppercase; opacity:.85; margin-bottom:8px}
+  header.doc h1{margin:0 0 6px; font-size:27px; line-height:1.25}
+  header.doc p{margin:6px 0 0; opacity:.92; font-size:14px}
+  .meta-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px}
+  .meta-row span{background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28);
+    padding:4px 10px; border-radius:999px; font-size:12.5px}
+
+  section{background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:22px 26px; margin:16px 0; box-shadow:0 1px 2px rgba(20,30,40,.03)}
+  section.optional{border:1px dashed var(--opt); background:#fbfbfe}
+  h2{font-size:19px; margin:2px 0 4px; display:flex; align-items:center; gap:10px}
+  h2 .num{background:var(--accent); color:#fff; width:28px; height:28px; border-radius:8px;
+    display:inline-flex; align-items:center; justify-content:center; font-size:14px; flex:none}
+  section.optional h2 .num{background:var(--opt)}
+  .tag-opt{background:var(--opt-soft); color:var(--opt); border:1px solid #d3d3ee;
+    font-size:11.5px; font-weight:600; padding:2px 9px; border-radius:999px; margin-left:6px}
+  .sub{color:var(--muted); font-size:13.5px; margin:0 0 14px; font-style:italic}
+  h3{font-size:15px; margin:18px 0 6px; color:var(--accent)}
+
+  table{width:100%; border-collapse:collapse; margin:10px 0 6px; font-size:14px}
+  th,td{border:1px solid var(--line); padding:8px 11px; text-align:left; vertical-align:top}
+  th{background:var(--head); font-weight:600}
+  td.n,th.n{text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums}
+  tr:nth-child(even) td{background:#fafbfc}
+  .amt{font-weight:700; color:var(--accent); white-space:nowrap}
+
+  .note{background:var(--accent-soft); border-left:4px solid var(--accent);
+    padding:10px 14px; border-radius:0 8px 8px 0; margin:12px 0; font-size:13.5px}
+  .warn{background:var(--warn-soft); border-left:4px solid var(--warn);
+    padding:10px 14px; border-radius:0 8px 8px 0; margin:12px 0; font-size:13.5px}
+  .warn b{color:var(--warn)}
+  .optnote{background:var(--opt-soft); border-left:4px solid var(--opt);
+    padding:10px 14px; border-radius:0 8px 8px 0; margin:12px 0; font-size:13.5px}
+  .optnote b{color:var(--opt)}
+  .params{background:var(--gold-soft); border:1px solid #ecdfb6; border-radius:12px; padding:6px 20px; margin:16px 0}
+  .params ul{margin:12px 0; padding-left:20px}
+  .params li{margin:5px 0}
+  ul.tight{margin:8px 0; padding-left:20px}
+  ul.tight li{margin:4px 0}
+  .pending{color:var(--warn); font-weight:600}
+  .foot{color:var(--muted); font-size:12.5px; text-align:center; margin-top:30px}
+  @media print{
+    body{background:#fff; font-size:12px}
+    .wrap{padding:0}
+    section,header.doc{box-shadow:none; break-inside:avoid}
+    header.doc{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="doc">
+  <div class="kick">Bản nháp nội bộ · để rà soát</div>
+  <h1>Chính sách thưởng động lực<br>Đội R&D Telani — mảng Etsy</h1>
+  <p>Áp dụng H1 2026 · Quy mô đội: 5 idea + 12 designer (17 người)</p>
+  <div class="meta-row">
+    <span>Best seller H1: 13 / kỳ vọng 20</span>
+    <span>Ngưỡng Streak = 50 sale · Hit-rate = 100 sale</span>
+    <span>Margin TB = 27%</span>
+    <span>Không chia vai — cả 2 thưởng như nhau</span>
+  </div>
+</header>
+
+<section>
+  <h2>Mục tiêu &amp; nguyên tắc thiết kế</h2>
+  <p class="sub">Chính sách nhắm tới: tăng số best seller, nâng chất lượng đầu ra, khuyến khích idea đột phá, chống trì trệ sáng tạo, và thúc đẩy chia sẻ trong đội.</p>
+  <p>Chính sách cân 4 cặp đối trọng để tránh tác dụng phụ:</p>
+  <ul class="tight">
+    <li><b>Kết quả</b> (sale) ⇄ <b>Hành vi</b> (đều đặn, đột phá — thứ đội kiểm soát được)</li>
+    <li><b>Cá nhân</b> ⇄ <b>Đội</b></li>
+    <li><b>Thưởng nóng một lần</b> ⇄ <b>Thưởng định kỳ</b></li>
+    <li><b>Tiền mặt</b> ⇄ <b>Ghi nhận phi tiền mặt</b></li>
+  </ul>
+  <div class="note"><b>Nguyên tắc gốc:</b> mỗi đồng thưởng phải gắn với một <b>kết quả thị trường</b> (sale/hit) hoặc một tiêu chí được hội đồng duyệt — <b>không</b> thưởng theo số lượng listing thô (tránh đẻ "rác phẩm").</div>
+  <div class="warn"><b>Không chia vai:</b> khi một mẫu là công của cả idea &amp; designer, <b>mỗi người nhận đủ mức thưởng như nhau</b> (không chia đôi). Ví dụ mẫu best seller ≤3 tháng → idea 1tr <i>và</i> designer 1tr.</div>
+  <div class="note"><b>Hai ngưỡng "trúng" khác nhau — cố ý:</b> <b>Streak</b> dùng ngưỡng <b>50 sale</b> (bar tháng, cần dễ với tới để giữ nhịp đều); <b>Hit-rate</b> dùng ngưỡng <b>100 sale</b> (bar quý, đo chất lượng cao hơn). <b>Thưởng theo tháng tối đa 1tr; thưởng theo quý được phép cao hơn</b> để khuyến khích.</div>
+</section>
+
+<section>
+  <h2><span class="num">1</span> Best Seller <span style="font-size:13px;color:var(--muted);font-weight:400">— thưởng nóng, đỉnh cao · theo SỰ KIỆN</span></h2>
+  <p class="sub">Trigger: listing cán <b>300 sale tích lũy</b>. Mức thưởng theo <b>tốc độ cán mốc</b> (lên càng nhanh, thưởng càng cao). Chốt tại thời điểm chạm 300, tính theo ngày publish của listing.</p>
+  <table>
+    <tr><th>Thời gian từ lúc publish → cán 300 sale</th><th class="n">Thưởng / người</th></tr>
+    <tr><td>≤ 3 tháng</td><td class="n amt">1.000k</td></tr>
+    <tr><td>&gt; 3 – 6 tháng</td><td class="n amt">500k</td></tr>
+    <tr><td>&gt; 6 – 12 tháng</td><td class="n amt">300k</td></tr>
+    <tr><td>&gt; 12 tháng</td><td class="n">0</td></tr>
+  </table>
+  <p style="font-size:13px;color:var(--muted)">Cả idea &amp; designer của mẫu đều nhận mức trên. Phần &gt;12 tháng = 0 để nhất quán mục tiêu "đẻ hit nhanh"; phần bán tiếp đã có Thưởng doanh thu 6 tháng lo.</p>
+</section>
+
+<section>
+  <h2><span class="num">2</span> Hit-rate <span style="font-size:13px;color:var(--muted);font-weight:400">— chất lượng cốt lõi, chống rác · theo QUÝ</span></h2>
+  <p class="sub">Đo <b>tỷ lệ trúng</b>: trong số listing đăng, bao nhiêu % đạt ≥100 sale. Thưởng người "ít mà chất", tự động phạt người spam (mẫu số phình → tỷ lệ tụt).</p>
+  <p style="font-size:13.5px">Hit-rate = (số listing đạt ≥100 sale) ÷ (tổng listing đăng trong quý). <b>Điều kiện xét:</b> đăng ≥5 listing/quý (để tỷ lệ có ý nghĩa — không phải thưởng số lượng).</p>
+  <table>
+    <tr><th>Hit-rate trong quý (ngưỡng 100 sale)</th><th class="n">Thưởng</th></tr>
+    <tr><td>≥ 30% — Xuất sắc</td><td class="n amt">2.000k</td></tr>
+    <tr><td>≥ 18% — Tốt</td><td class="n amt">1.200k</td></tr>
+    <tr><td>≥ 8% — Đạt</td><td class="n amt">600k</td></tr>
+    <tr><td>&lt; 8%</td><td class="n">0</td></tr>
+  </table>
+  <div class="note"><b>Thưởng quý cao hơn trần tháng (được &gt;1tr)</b> — vì đây là phần thưởng chất lượng khó, đòi hỏi tích lũy cả quý, và để tạo động lực mạnh cho việc làm hàng chất.</div>
+  <p class="pending" style="font-size:13px">⚠ 3 mốc % (30/18/8%) là đề xuất khởi điểm — đã hạ so với bản trước vì ngưỡng lên 100 sale khó hơn. Cần hiệu chỉnh khi có tổng số listing/quý thực tế của team.</p>
+</section>
+
+<section>
+  <h2><span class="num">3</span> Streak "tháng có hit" <span style="font-size:13px;color:var(--muted);font-weight:400">— chống trì trệ, thưởng đều đặn · theo THÁNG</span></h2>
+  <p class="sub">Neo chuỗi = mỗi tháng có ≥1 listing lần đầu vượt <b>50 sale</b>. Thưởng theo <b>2 chiều</b>: độ dài chuỗi (đều đặn) × số hit trong tháng (số winner). <b>Trần 1tr/tháng.</b></p>
+  <p style="font-size:13.5px"><b>Thưởng tháng = (theo số hit) + (cộng theo độ dài chuỗi)</b> — nhờ vậy, cùng số hit thì ai giữ chuỗi lâu hơn luôn cao hơn.</p>
+  <table>
+    <tr><th>Chuỗi ↓ \ Số hit trong tháng →</th><th class="n">1 hit</th><th class="n">2 hit</th><th class="n">3 hit</th><th class="n">4+ hit</th></tr>
+    <tr><td>Tháng 1</td><td class="n">200k</td><td class="n">300k</td><td class="n">400k</td><td class="n">500k</td></tr>
+    <tr><td>Tháng 2</td><td class="n">300k</td><td class="n">400k</td><td class="n">500k</td><td class="n">600k</td></tr>
+    <tr><td>Tháng 3</td><td class="n">400k</td><td class="n">500k</td><td class="n">600k</td><td class="n">700k</td></tr>
+    <tr><td>Tháng 4</td><td class="n">500k</td><td class="n">600k</td><td class="n">700k</td><td class="n">800k</td></tr>
+    <tr><td>Tháng 5</td><td class="n">600k</td><td class="n">700k</td><td class="n">800k</td><td class="n">900k</td></tr>
+    <tr><td>Tháng 6+</td><td class="n">700k</td><td class="n">800k</td><td class="n">900k</td><td class="n amt">1.000k</td></tr>
+  </table>
+  <ul class="tight" style="font-size:13.5px">
+    <li><b>Phao freeze — 1 lần/quý:</b> tháng không có hit thì chuỗi không reset, giữ nguyên bậc (nhưng tháng đó không có tiền). Hết phao mà vẫn lỡ → reset về 0.</li>
+    <li><b>Mốc chuỗi dài (tính riêng, không đụng trần tháng):</b> giữ 6 tháng liên tiếp → <span class="amt">+1.000k</span> + danh hiệu, một lần.</li>
+  </ul>
+  <div class="note"><b>Đều đặn thắng dồn cục:</b> người ra 1 hit/tháng suốt 3 tháng (200+300+400 = 900k) ăn cao hơn người dồn 3 hit vào một tháng đơn lẻ (chuỗi mới → 400k).</div>
+</section>
+
+<section>
+  <h2><span class="num">4</span> Idea đột phá &amp; Ngách mới <span style="font-size:13px;color:var(--muted);font-weight:400">— đột phá + đa dạng hóa · theo SỰ KIỆN</span></h2>
+  <p class="sub">Sân chơi chính của nhóm idea. Tách "khích lệ đề xuất" khỏi "thưởng kết quả".</p>
+
+  <h3>4A — Ngách mới (thưởng chiến lược)</h3>
+  <table>
+    <tr><th>Trigger</th><th class="n">Thưởng</th></tr>
+    <tr><td>Mẫu <b>đầu tiên</b> của một ngách mới đạt hit (≥50 sale)</td><td class="n amt">300k</td></tr>
+    <tr><td>Ngách mới có <b>best seller đầu tiên</b> (cán 300)</td><td class="n amt">+500k</td></tr>
+  </table>
+  <p style="font-size:13px;color:var(--muted)">"Đầu tiên / ngách mới" do <b>hội đồng hậu kiểm</b> khi mẫu đạt hit, dùng ngày publish làm bằng chứng. Cố ý cho stack với Module 1 — người tiên phong ngách mới xứng đáng nhận cả hai.</p>
+
+  <h3>4B — Idea/insight đột phá được team áp dụng</h3>
+  <table>
+    <tr><th>Trigger</th><th class="n">Thưởng</th></tr>
+    <tr><td>Idea/quy trình/nguồn được hội đồng duyệt &amp; <b>team áp dụng thật</b></td><td class="n amt">200k</td></tr>
+    <tr><td>"Idea of the quarter" (bình chọn từ các idea đã áp dụng)</td><td class="n amt">500k + danh hiệu</td></tr>
+  </table>
+  <div class="warn"><b>Chống trùng thưởng:</b> 4B chỉ thưởng cho <i>hành vi đóng góp &amp; được áp dụng</i>. Khi idea ra hit thật, kết quả đó đã được Hit-rate / Streak / Best Seller thưởng — không thưởng lại.</div>
+</section>
+
+<section>
+  <h2><span class="num">5</span> Chuỗi đội + Vinh danh <span style="font-size:13px;color:var(--muted);font-weight:400">— mục tiêu 20 + văn hóa · theo THÁNG/QUÝ</span></h2>
+  <p class="sub">Cân lại phần thưởng cá nhân, khiến mọi người muốn cả đội thắng và sẵn sàng chia sẻ.</p>
+
+  <h3>5A — Quỹ thưởng đội theo tháng (chỉ tiêu ≥4 best seller/tháng)</h3>
+  <table>
+    <tr><th>Best seller đội đạt trong tháng</th><th class="n">Quỹ đội</th></tr>
+    <tr><td>&lt; 4 (dưới chỉ tiêu)</td><td class="n">0</td></tr>
+    <tr><td>4 (đạt)</td><td class="n amt">2.000k</td></tr>
+    <tr><td>5</td><td class="n amt">3.000k</td></tr>
+    <tr><td>6+ (vượt)</td><td class="n amt">4.000k</td></tr>
+  </table>
+  <ul class="tight" style="font-size:13.5px">
+    <li><b>Chuỗi đội:</b> 2 tháng liền đạt chỉ tiêu → quỹ ×1,2; từ 3 tháng liền → ×1,5.</li>
+    <li><b>Cách chia:</b> chia đều 17 người (đóng góp cá nhân đã có module 1–4 lo). Quỹ chung → không dính trần 1tr.</li>
+  </ul>
+
+  <h3>5B — Vinh danh (phi tiền mặt)</h3>
+  <table>
+    <tr><th>Danh hiệu</th><th>Nhịp</th><th>Phần thưởng</th></tr>
+    <tr><td>Best Idea</td><td>Tháng</td><td>Spotlight + quà nhỏ</td></tr>
+    <tr><td>Top Hit-rate</td><td>Quý</td><td>Quyền chọn dự án / ngân sách test riêng</td></tr>
+    <tr><td>Most Improved</td><td>Tháng</td><td>Spotlight + quà</td></tr>
+    <tr><td>Chuỗi dài nhất</td><td>Tháng</td><td>Vinh danh bảng xếp hạng</td></tr>
+  </table>
+</section>
+
+<section class="optional">
+  <h2><span class="num">6</span> Thưởng doanh thu quý <span class="tag-opt">THƯỞNG THÊM · CHỜ NGƯỠNG</span></h2>
+  <p class="sub">Chính sách hiện đã có <b>thưởng doanh thu theo 6 tháng</b> của team. Module này là khoản "cầu nối" theo quý, giúp có thưởng sớm trước kỳ chốt 6 tháng — <b>thưởng thêm độc lập</b> (cộng trên khoản 6 tháng), <b>kẹp điều kiện chất lượng</b> để không thành thưởng doanh thu thuần.</p>
+
+  <h3>Cổng điều kiện (phải qua CẢ HAI mới xét)</h3>
+  <ul class="tight" style="font-size:13.5px">
+    <li><b>Điều kiện 1 — doanh thu:</b> doanh thu ròng portfolio cá nhân trong quý ≥ <span class="pending">[ngưỡng — cần dữ liệu doanh thu]</span>.</li>
+    <li><b>Điều kiện 2 — cổng chất lượng:</b> hit-rate quý ≥ 8% (mốc "Đạt" của Module 2). → Người có doanh thu nhờ xả rác <b>không</b> qua cổng.</li>
+  </ul>
+
+  <h3>Mức thưởng (nháp — theo bậc doanh thu quý, ngưỡng ĐẶT CAO)</h3>
+  <table>
+    <tr><th>Doanh thu ròng quý của portfolio</th><th class="n">Thưởng thêm (nếu qua cổng)</th></tr>
+    <tr><td>Bậc 1 &nbsp;<span class="pending">[cần số — mức cao]</span></td><td class="n amt">500k</td></tr>
+    <tr><td>Bậc 2 &nbsp;<span class="pending">[cần số]</span></td><td class="n amt">1.000k</td></tr>
+    <tr><td>Bậc 3 &nbsp;<span class="pending">[cần số]</span></td><td class="n amt">2.000k</td></tr>
+  </table>
+  <div class="optnote"><b>Đã chốt: (b) thưởng thêm độc lập</b> — cộng trên khoản doanh thu 6 tháng, không trừ.<br>
+    <b>Kiểm soát chi phí bằng NGƯỠNG cao:</b> đặt Bậc 1 ở mức doanh thu mà chỉ ~top 20–30% cá nhân trong quý chạm tới (tương đương portfolio phải có nhiều mẫu bán tốt). Nhờ đó thưởng thêm chỉ rơi vào người xuất sắc thật, tổng chi không phình. Cần <b>dữ liệu doanh thu quý theo cá nhân</b> để chốt 3 ngưỡng này.</div>
+</section>
+
+<section>
+  <h2>Gói lại cho vai IDEA (5 người)</h2>
+  <table>
+    <tr><th>Module</th><th>Idea kiếm thưởng thế nào</th></tr>
+    <tr><td>1 · Best Seller</td><td>Nhận <b>đủ mức</b> mỗi mẫu (từ concept của họ) cán 300</td></tr>
+    <tr><td>2 · Hit-rate</td><td>Tính trên các listing sinh ra từ concept của họ (ngưỡng 100 sale)</td></tr>
+    <tr><td>3 · Streak</td><td>"Tháng có hit" = tháng concept của họ đẻ ≥1 mẫu ≥50 sale</td></tr>
+    <tr><td>4 · Idea/Ngách mới</td><td>Sân nhà — phần lớn thuộc idea</td></tr>
+    <tr><td>5 · Đội + Vinh danh</td><td>Như mọi người</td></tr>
+    <tr><td>6 · Doanh thu quý <span class="tag-opt">tùy chọn</span></td><td>Nếu áp dụng: tính trên portfolio concept của họ, qua cùng cổng điều kiện</td></tr>
+  </table>
+  <div class="note"><b>Quy tắc bắt buộc:</b> mỗi listing gắn 1 idea-owner + 1 designer-owner ngay khi tạo. Nếu designer tự nghĩ concept (không có idea-owner) → designer nhận cả hai luồng thưởng.</div>
+</section>
+
+<section>
+  <h2>Toàn cảnh chính sách</h2>
+  <table>
+    <tr><th>#</th><th>Module</th><th>Nhịp</th><th>Trần</th><th>Thưởng cho</th></tr>
+    <tr><td>1</td><td>Best Seller</td><td>Sự kiện</td><td>1tr</td><td>Mẫu cán 300, theo tốc độ</td></tr>
+    <tr><td>2</td><td>Hit-rate (≥100 sale)</td><td>Quý</td><td>&gt;1tr</td><td>Tỷ lệ trúng (chất lượng)</td></tr>
+    <tr><td>3</td><td>Streak (≥50 sale)</td><td>Tháng</td><td>1tr</td><td>Đều đặn + số winner/tháng</td></tr>
+    <tr><td>4</td><td>Idea / Ngách mới</td><td>Sự kiện</td><td>—</td><td>Đột phá + đa dạng hóa</td></tr>
+    <tr><td>5</td><td>Đội + Vinh danh</td><td>Tháng/Quý</td><td>quỹ chung</td><td>Mục tiêu chung + văn hóa</td></tr>
+    <tr><td>6</td><td>Doanh thu quý <span class="tag-opt">tùy chọn</span></td><td>Quý</td><td>&gt;1tr</td><td>Cầu nối trước kỳ 6 tháng, có cổng</td></tr>
+  </table>
+  <h3>Chống gian lận (áp cho mọi module)</h3>
+  <ul class="tight" style="font-size:13.5px">
+    <li>Trừ đơn hoàn/hủy khỏi mọi con số sale/doanh thu.</li>
+    <li>Chốt 1 nguồn số liệu duy nhất (Etsy Shop Manager export).</li>
+    <li>Loại sale bất thường (tự mua để vượt mốc).</li>
+    <li>Rà lại chính sách mỗi quý (chính sách thưởng luôn bị "học cách lách").</li>
+  </ul>
+</section>
+
+<section class="params">
+  <h2 style="color:var(--gold)">Tham số &amp; việc còn treo</h2>
+  <ul>
+    <li>✅ Ngưỡng <b>Streak = 50 sale</b> · <b>Hit-rate = 100 sale</b></li>
+    <li>✅ Trần thưởng: <b>tháng ≤ 1tr</b> · <b>quý được &gt; 1tr</b></li>
+    <li>✅ Không chia vai — idea &amp; designer thưởng như nhau</li>
+    <li>✅ Đã bỏ thưởng doanh thu % (đã có thưởng doanh thu 6 tháng)</li>
+    <li>⚠ <b>3 mốc hit-rate (30/18/8%)</b> — cần hiệu chỉnh theo tổng listing/quý thực tế</li>
+    <li class="pending">⏳ Danh sách <b>ngách chủ lực</b> — bạn gửi sau</li>
+    <li>✅ <b>Module 6</b>: làm — <b>thưởng thêm độc lập (b)</b>, ngưỡng bậc đặt cao</li>
+    <li class="pending">⏳ <b>3 ngưỡng doanh thu quý</b> (Module 6) — cần dữ liệu doanh thu quý theo cá nhân</li>
+  </ul>
+</section>
+
+<p class="foot">Bản nháp để rà soát nội bộ · Đội R&amp;D Telani (Etsy) · H1 2026 — mọi con số là đề xuất, chưa phải quyết định cuối.</p>
+
+</div>
+</body>
+</html>
